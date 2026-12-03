@@ -1,3 +1,22 @@
 The data I will use is:
 dataset 1: clinical_data_breast_cancer.csv
 dataset 2: 77_cancer_proteomes_CPTAC_itraq.csv
+
+The Anaysis of The dataset confirms that there is no need for log transform
+There are three replicated patient ids among the dataset > the solution is to average The two Profiles
+The next decision in data preprocessing is going to be missing value handling (there are two choices:
+- filtering out high missingess
+- keeping them and imputing them later 
+)
+--> to decide which option I should go with, I first need to check whether the missingness is biologically meaningful or not
+
+The missingess is often a signal more than noise:
+- checking whether the missigness is biologically meaningful is a core validity step
+- getting the mechanism(it is the process that led to the missigness) roughly right matters more than picking good imputation algorithm
+- The mechanism dictates whether imputation is even appropiate and what the results mean
+- skipping this step is of the most common sources of silent bias in biological data analysis
+
+
+The result of the diagnostic states that the missigness is more of MNAR(missigness not at random - the missingess is abundant)
+
+- the next thing to do is the imputation filtering out
