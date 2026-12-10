@@ -37,9 +37,7 @@ miss_by_subtype["overall_miss_rate"] = expr_sub.isna().mean(axis=0).values
 
 print("\ntop proteins with largest PAM50 missigness gap")
 top_gap = miss_by_subtype.sort_values("max_subtype_gap", ascending=False).head(10)
-print(top_gap.round(3))
-
-#Chi-square test on missing vs. observed across PAM50 for top-gap candidates
+print(top_gap.round(3))#Chi-square test on missing vs. observed across PAM50 for top-gap candidates
 chi_rows = []
 for prot_name in top_gap.index:
   is_na = expr_sub[prot_name].isna()

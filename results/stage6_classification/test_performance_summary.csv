@@ -1,0 +1,3 @@
+model,test_accuracy,test_bal_acc,test_macro_f1,test_macro_auroc
+LogReg_L2,0.625,0.6000000000000001,0.6,0.8686688311688312
+RandomForest,0.625,0.525,0.5119047619047619,0.8889069264069265

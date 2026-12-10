@@ -1,3 +1,7 @@
+PAM50 mRNA refers to the messenger RNA expression levels of a specific 50 gene signature used to classify breast tumors into biological subtypes and estimate recurrence risk
+
+
+
 The data I will use is:
 dataset 1: clinical_data_breast_cancer.csv
 dataset 2: 77_cancer_proteomes_CPTAC_itraq.csv
@@ -20,3 +24,20 @@ The missingess is often a signal more than noise:
 The result of the diagnostic states that the missigness is more of MNAR(missigness not at random - the missingess is abundant)
 
 - the next thing to do is the imputation filtering out
+
+
+- the subtypes do not form perfectly distinct seperated clusters. there is overlap, this suggests that while the PAM50 subtypes are biologically read, the proteome alone does not perfectly sepecrate them into neat boxes 
+- model global clustering alignment with PAM50 mRNA
+
+
+- The results that we find are matching the ground truth 
+- those genes are asssociated with PAM50 subtypes (the four subtypes that we have in our datasets)
+
+
+- stage four gives the differential expression stats of the proteins that we have, we took those proteins and we borrowed the gene symbols from them to use them in the pathway enrichment
+
+
+- we started by unsupervised clustering because I want to validate that PAM50 reflect real non technical  biological structure, earning the trust needed before i run supervised differential testing and pathway enrichment on those labels
+
+
+
